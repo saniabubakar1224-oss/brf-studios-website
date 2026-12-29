@@ -1,1 +1,13 @@
+name = "brfstudiosltd"
+main = "src/index.js"
+compatibility_date = "2026-12-29"
 
+[[d1_databases]]
+binding = "DB"
+database_name = "brf-studios-db"
+database_id = "d38028f5-50b4-4bd1-bfd6-2851be450c5f"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
